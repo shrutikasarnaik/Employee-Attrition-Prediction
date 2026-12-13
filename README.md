@@ -107,19 +107,4 @@ Through this project, I aim to strengthen my understanding of:
 - Model evaluation and comparison.
 - Applying Machine Learning to practical business problems.
 
-## Credits and References
-
-This project is based on the IBM HR Analytics Employee Attrition dataset and builds upon the work in the following repository:
-
-**Original Repository:**  
-https://github.com/Anjy001/IBM-HR-Analytics-Employee-Attrition
-
-The original author and applicable dataset and code licences are acknowledged. Modifications and additional analysis will be documented as I develop this project.
-
-## Project Status
-
-Learning and development in progress.
-
----
-
 **Focus:** Data Analysis | Machine Learning | Python | AI/ML
